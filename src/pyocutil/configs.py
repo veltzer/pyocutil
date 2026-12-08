@@ -2,7 +2,6 @@
 All configurations for pyocutil
 """
 
-
 from pytconf import Config, ParamCreator
 
 
@@ -10,6 +9,7 @@ class ConfigVerbose(Config):
     """
     Parameters for verbosity
     """
+
     verbose = ParamCreator.create_bool(
         help_string="print the command?",
         default=False,
@@ -20,6 +20,7 @@ class ConfigSymlinkInstall(Config):
     """
     Parameters for the symlink install tool
     """
+
     source_folder = ParamCreator.create_existing_folder(
         help_string="Which folder to install from?",
     )
